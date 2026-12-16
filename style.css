@@ -139,14 +139,14 @@ h2 {
         /* Troisième photographie */
         .gallery img:nth-child(3) {
             grid-column: 2;
-            object-position: 50% 30%;
+            object-position: 50% 61%;
         }
 
         /* Quatrième photographie */
         .gallery img:nth-child(4) {
             grid-column: 1 / -1;
             height: 300px;
-            object-position: 50% 70%;
+            object-position: 50% 67%;
         }
 
 /* Projets */
