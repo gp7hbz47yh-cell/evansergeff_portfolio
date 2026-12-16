@@ -18,7 +18,6 @@ body {
 }
 
 /* Navigation */
-
 header {
     display: flex;
     justify-content: space-between;
@@ -282,14 +281,26 @@ footer {
 
 
 
+/*----------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+----Adaptation aux téléphones-------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------*/
 
-/* Adaptation aux téléphones */
 
 @media (max-width: 650px) {
 
     header {
         flex-direction: column;
         gap: 20px;
+    }
+
+    .logo{
+        font-size: 13px;
+        letter-spacing: 3px;
+        text-decoration: none;
+        color: #252525;
+        font-weight: bold;
     }
 
     nav {
@@ -344,7 +355,30 @@ footer {
         padding-top: 35px
     }
 
-    .project h3 {
-        font-size: 14px;
+    /* Projets */
+    .project {
+        padding: 0;
+        /* margin-bottom: 80px; */
     }
+
+    .project-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 8px;
+        row-gap: 15px;
+    }
+
+    .project h3 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        margin: 0;
+        font-family: Georgia, serif;
+        font-size: 20px;
+        font-weight: normal;
+        text-align: center;
+    }
+
 }
